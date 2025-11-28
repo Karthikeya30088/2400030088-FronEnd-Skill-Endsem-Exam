@@ -1,0 +1,29 @@
+.container {
+  text-align: center;
+  margin: 40px auto;
+  width: 400px;
+  font-family: Arial, sans-serif;
+}
+
+ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+.list-item {
+  padding: 12px;
+  margin: 8px 0;
+  background: #282c34;
+  color: white;
+  border-radius: 6px;
+  cursor: grab;
+  transition: 0.2s;
+}
+
+.list-item:hover {
+  background: #444;
+}
+
+h1, h2 {
+  margin-bottom: 15px;
+}
